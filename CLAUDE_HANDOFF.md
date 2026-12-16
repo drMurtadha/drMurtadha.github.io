@@ -31,7 +31,7 @@ Owner decisions that must remain enforced:
 - WordPress REST is an import source only, never a runtime dependency.
 - Keep all unapproved WordPress media quarantined.
 - The five current photographs and September 2026 CV are approved.
-- Scopus snapshot: 81 documents, 885 citations and h-index 15, verified 13 September 2026.
+- Scopus snapshot: 83 documents, 933 citations and h-index 15, verified 16 December 2026.
 - Do not add AnimMaster yet.
 - Keep preview output `noindex,nofollow`.
 - Do not change or disable `people.utm.my/murtadha`.

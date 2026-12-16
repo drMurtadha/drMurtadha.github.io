@@ -1,8 +1,40 @@
 {
   "generatedFrom": "https://people.utm.my/murtadha/scopus-indexed-publications/",
-  "sourceModifiedAt": "2026-09-13T08:15:57",
-  "count": 79,
+  "sourceModifiedAt": "2026-12-16T09:16:20",
+  "count": 83,
   "records": [
+    {
+      "year": 2026,
+      "title": "Teacher-Guided Differentiable Sequence–Ensemble Learning for Explainable Insider Threat Detection",
+      "venue": "IEEE Access",
+      "type": "Article",
+      "citations": 0,
+      "url": "https://doi.org/10.1109/ACCESS.2026.3757171"
+    },
+    {
+      "year": 2026,
+      "title": "Early detection of autism spectrum disorder through hybrid deep learning and classical machine learning approaches",
+      "venue": "Bulletin of Electrical Engineering and Informatics",
+      "type": "Article",
+      "citations": 0,
+      "url": "https://doi.org/10.11591/eei.v15i4.10905"
+    },
+    {
+      "year": 2026,
+      "title": "Real-Time Human Detection for Heritage Monitoring Using YOLOv11n with Lightweight Attention Mechanisms",
+      "venue": "Proc. IITS 2026",
+      "type": "Conference Paper",
+      "citations": 0,
+      "url": "https://doi.org/10.1109/IITS69561.2026.11648446"
+    },
+    {
+      "year": 2026,
+      "title": "Does It Generalize? A Cross-Dataset Study of Graph-Based Insider Threat Detection Beyond CERT",
+      "venue": "International Journal of Advanced Computer Science and Applications",
+      "type": "Article",
+      "citations": 0,
+      "url": "https://doi.org/10.14569/IJACSA.2026.0170991"
+    },
     {
       "year": 2026,
       "title": "Enhanced Cluster-Based MAC Protocol Using Dynamic Stable Weighted Clustering and Markov Chain for Efficient VANET Communication",

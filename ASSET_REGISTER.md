@@ -28,9 +28,9 @@ Each was resized to a 1600px long edge and compressed to stay well under the sit
 
 | Local asset | WordPress media ID | Verification | Treatment |
 |---|---:|---|---|
-| `mohd-murtadha-cv-2026.pdf` | 7604 | 46-page A4 PDF; title and author metadata match; SHA-256 `8adb025cad46b04e925cb928700f38bac9a7d6fcd5502f9822d0c5c66ffa471c` | Local static download from `/cv/` |
+| `mohd-murtadha-cv-2026.pdf` | none (local file) | 45-page A4 PDF, web edition, pending owner review; SHA-256 `f9edee2c5a8c8cab86217ad4fddd1bb2231ffa34e9d39f3226c31f3f048a1f2f` | Local static download from `/cv/` |
 
-The CV is the September 2026 upload identified as the newest matching CV in the audit snapshot. The static site links to its local copy and does not fetch it from WordPress at runtime.
+The CV is the 16 December 2026 edition. The web copy omits date of birth, marital status, home address, mobile number and personal email. It replaces the September 2026 upload (media ID 7604). The static site links to its local copy and does not fetch it from WordPress at runtime.
 
 ## Guardrails
 

@@ -23,6 +23,6 @@ for (const node of root.querySelectorAll('.mm-year, .mm-rec')) {
   if (currentYear && title) records.push({ year: currentYear, title, venue, type: type || null, citations, url });
 }
 
-if (records.length !== 79) throw new Error(`Expected 79 detailed Scopus records; found ${records.length}.`);
+if (records.length !== 83) throw new Error(`Expected 83 detailed Scopus records; found ${records.length}.`);
 await writeFile(output, `${JSON.stringify({ generatedFrom: source.legacyUrl, sourceModifiedAt: source.sourceModifiedAt, count: records.length, records }, null, 2)}\n`);
 console.log(`Built ${records.length} structured publication records at ${output}.`);

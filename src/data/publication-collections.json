@@ -3,16 +3,61 @@
     "key": "web-of-science",
     "title": "Web of Science-indexed publications",
     "label": "Web of Science Core Collection",
-    "expected": 35,
+    "expected": 42,
     "generatedFrom": "https://people.utm.my/murtadha/web-of-science-indexed-publications/",
-    "sourceModifiedAt": "2026-09-12T16:08:10",
+    "sourceModifiedAt": "2026-12-16T09:28:19",
     "records": [
+      {
+        "year": 2026,
+        "title": "Teacher-Guided Differentiable Sequence–Ensemble Learning for Explainable Insider Threat Detection",
+        "venue": "IEEE Access",
+        "type": "Article",
+        "citations": 0,
+        "status": null,
+        "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001951071000033&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      {
+        "year": 2026,
+        "title": "Does It Generalize? A Cross-Dataset Study of Graph-Based Insider Threat Detection Beyond CERT",
+        "venue": "International Journal of Advanced Computer Science and Applications",
+        "type": "Article",
+        "citations": 2,
+        "status": null,
+        "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001927269800001&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      {
+        "year": 2026,
+        "title": "Enhancing symbolic image classification through Gaussian copulas and optimized distinguishing points",
+        "venue": "PLOS ONE",
+        "type": "Article",
+        "citations": 0,
+        "status": null,
+        "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001744419200031&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      {
+        "year": 2026,
+        "title": "Enhanced Cluster-Based MAC Protocol Using Dynamic Stable Weighted Clustering and Markov Chain for Efficient VANET Communication",
+        "venue": "Wireless Personal Communications",
+        "type": "Article",
+        "citations": 0,
+        "status": null,
+        "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001775366500001&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      {
+        "year": 2026,
+        "title": "Review of Deep Learning Traffic Congestion Control in Intelligent Transportation Systems",
+        "venue": "Acta Universitatis Sapientiae Informatica",
+        "type": "Review",
+        "citations": 0,
+        "status": null,
+        "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001834926000002&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
       {
         "year": 2025,
         "title": "Enhancing MANET Security Through Long Short-Term Memory-Based Trust Prediction in Location-Aided Routing Protocols",
         "venue": "IEEE Access",
         "type": "Article",
-        "citations": 5,
+        "citations": 6,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001530173700009&DestLinkType=FullRecord&DestApp=WOS_CPL"
       },
@@ -30,7 +75,7 @@
         "title": "Deep Learning and Edge Computing in Agriculture: A Comprehensive Review of Recent Trends and Innovations",
         "venue": "IEEE Access",
         "type": "Article",
-        "citations": 4,
+        "citations": 7,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001547311700001&DestLinkType=FullRecord&DestApp=WOS_CPL"
       },
@@ -57,7 +102,7 @@
         "title": "Advanced Intrusion Detection in MANETs: A Survey of Machine Learning and Optimization Techniques for Mitigating Black/Gray Hole Attacks",
         "venue": "IEEE Access",
         "type": "Article",
-        "citations": 24,
+        "citations": 25,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001339065500001&DestLinkType=FullRecord&DestApp=WOS_CPL"
       },
@@ -75,7 +120,7 @@
         "title": "SSDWSN: A Scalable Software-Defined Wireless Sensor Networks",
         "venue": "IEEE Access",
         "type": "Article",
-        "citations": 9,
+        "citations": 10,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:001162068400001&DestLinkType=FullRecord&DestApp=WOS_CPL"
       },
@@ -84,7 +129,7 @@
         "title": "An Overview of Machine Learning Techniques in Local Path Planning for Autonomous Underwater Vehicles",
         "venue": "IEEE Access",
         "type": "Article",
-        "citations": 36,
+        "citations": 38,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:000953365100001&DestLinkType=FullRecord&DestApp=WOS_CPL"
       },
@@ -156,7 +201,7 @@
         "title": "Toward Adaptive and Scalable OpenFlow-SDN Flow Control: A Survey",
         "venue": "IEEE Access",
         "type": "Article",
-        "citations": 116,
+        "citations": 117,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:000481972100169&DestLinkType=FullRecord&DestApp=WOS_CPL"
       },
@@ -186,6 +231,24 @@
         "citations": 0,
         "status": null,
         "url": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=wordpress2026&SrcAuth=WosAPI&KeyUT=WOS:000432202300015&DestLinkType=FullRecord&DestApp=WOS_CPL"
+      },
+      {
+        "year": 2017,
+        "title": "Analysis of ECG Biosignal Recognition for Client Identifiction",
+        "venue": "2017 IEEE International Conference on Signal and Image Processing Applications (ICSIPA)",
+        "type": "Meeting",
+        "citations": 4,
+        "status": null,
+        "url": "https://doi.org/10.1109/ICSIPA.2017.8120572"
+      },
+      {
+        "year": 2017,
+        "title": "Classification of Heart Sound Signals Using Autoregressive Model and Hidden Markov Model",
+        "venue": "Journal of Medical Imaging and Health Informatics",
+        "type": "Article",
+        "citations": 5,
+        "status": null,
+        "url": "https://doi.org/10.1166/JMIHI.2017.2079"
       },
       {
         "year": 2016,
