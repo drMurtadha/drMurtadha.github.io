@@ -57,11 +57,11 @@
       "sourceFilename": "MOHD-MURTADHA-CV-UTM-2026-UPDATED.pdf",
       "path": "/assets/documents/mohd-murtadha-cv-2026.pdf",
       "label": "Curriculum Vitae — Mohd Murtadha Mohamad",
-      "sourceMediaId": 7604,
-      "sourceDate": "2026-09",
-      "pages": 46,
-      "sha256": "8adb025cad46b04e925cb928700f38bac9a7d6fcd5502f9822d0c5c66ffa471c",
-      "approvedByOwner": true
+      "sourceMediaId": null,
+      "sourceDate": "2026-12",
+      "pages": 45,
+      "sha256": "f9edee2c5a8c8cab86217ad4fddd1bb2231ffa34e9d39f3226c31f3f048a1f2f",
+      "approvedByOwner": false
     }
   ]
 }

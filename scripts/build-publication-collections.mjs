@@ -4,7 +4,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 
 const sources = [
-  { key: 'web-of-science', file: 'web-of-science-indexed-publications.json', title: 'Web of Science-indexed publications', label: 'Web of Science Core Collection', expected: 35 },
+  { key: 'web-of-science', file: 'web-of-science-indexed-publications.json', title: 'Web of Science-indexed publications', label: 'Web of Science Core Collection', expected: 42 },
   { key: 'other', file: 'other-publications.json', title: 'Other verified publications', label: 'RADIS-verified outputs', expected: 40 },
   { key: 'non-indexed', file: 'verified-non-indexed-publications.json', title: 'Verified non-indexed publications', label: 'Institutionally verified records', expected: 5 }
 ];

@@ -32,15 +32,15 @@ if (academicProfile.metrics.scopus.hIndex !== 15) {
   console.error(`Expected verified Scopus h-index 15; found ${academicProfile.metrics.scopus.hIndex}.`);
   failures += 1;
 }
-if (publicationData.count !== 79 || publicationData.records.length !== 79) {
-  console.error(`Expected 79 detailed publication records; found ${publicationData.records.length}.`);
+if (publicationData.count !== 83 || publicationData.records.length !== 83) {
+  console.error(`Expected 83 detailed publication records; found ${publicationData.records.length}.`);
   failures += 1;
 }
 if (peopleData.currentPhd.length !== 9 || peopleData.currentMasters.length !== 5 || peopleData.summary.currentStudents !== 14) {
   console.error('Structured supervision data no longer matches the approved current-page snapshot.');
   failures += 1;
 }
-for (const [key, expected] of Object.entries({ 'web-of-science': 35, other: 40, 'non-indexed': 5 })) {
+for (const [key, expected] of Object.entries({ 'web-of-science': 42, other: 40, 'non-indexed': 5 })) {
   if (publicationCollections[key]?.records.length !== expected) {
     console.error(`Expected ${expected} records in ${key}; found ${publicationCollections[key]?.records.length}.`);
     failures += 1;
