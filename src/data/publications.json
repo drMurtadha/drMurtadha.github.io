@@ -1,6 +1,6 @@
 {
   "generatedFrom": "https://people.utm.my/murtadha/scopus-indexed-publications/",
-  "sourceModifiedAt": "2026-12-16T09:16:20",
+  "sourceModifiedAt": "2026-12-27T21:26:10",
   "count": 83,
   "records": [
     {
@@ -32,7 +32,7 @@
       "title": "Does It Generalize? A Cross-Dataset Study of Graph-Based Insider Threat Detection Beyond CERT",
       "venue": "International Journal of Advanced Computer Science and Applications",
       "type": "Article",
-      "citations": 0,
+      "citations": 1,
       "url": "https://doi.org/10.14569/IJACSA.2026.0170991"
     },
     {
@@ -64,7 +64,7 @@
       "title": "Explainable Artificial Intelligence (XAI) for Interpretable Heritage Building Maintenance Prediction",
       "venue": "Proc. ICBTDS 2025",
       "type": "Conference Paper",
-      "citations": 0,
+      "citations": 2,
       "url": "https://doi.org/10.1145/3786554.3786572"
     },
     {
@@ -72,7 +72,7 @@
       "title": "Enhancing MANET Security Through Long Short-Term Memory-Based Trust Prediction in Location-Aided Routing Protocols",
       "venue": "IEEE Access",
       "type": "Article",
-      "citations": 13,
+      "citations": 20,
       "url": "https://doi.org/10.1109/ACCESS.2025.3572619"
     },
     {
@@ -80,7 +80,7 @@
       "title": "Deep Learning and Edge Computing in Agriculture: A Comprehensive Review of Recent Trends and Innovations",
       "venue": "IEEE Access",
       "type": "Review",
-      "citations": 11,
+      "citations": 25,
       "url": "https://doi.org/10.1109/ACCESS.2025.3595621"
     },
     {
@@ -88,7 +88,7 @@
       "title": "Smart villages: a systematic review of trends, models, and metrics",
       "venue": "Cogent Social Sciences",
       "type": "Article",
-      "citations": 8,
+      "citations": 13,
       "url": "https://doi.org/10.1080/23311886.2025.2492833"
     },
     {
@@ -96,7 +96,7 @@
       "title": "Early skin disease diagnosis by using artificial neural network for internet of healthcare things",
       "venue": "Indonesian J. of Electrical Engineering and Computer Science",
       "type": "Article",
-      "citations": 1,
+      "citations": 3,
       "url": "https://doi.org/10.11591/ijeecs.v37.i2.pp1032-1041"
     },
     {
@@ -144,7 +144,7 @@
       "title": "Advanced Intrusion Detection in MANETs: A Survey of Machine Learning and Optimization Techniques for Mitigating Black/Gray Hole Attacks",
       "venue": "IEEE Access",
       "type": "Article",
-      "citations": 47,
+      "citations": 54,
       "url": "https://doi.org/10.1109/ACCESS.2024.3457682"
     },
     {
@@ -152,7 +152,7 @@
       "title": "Enhancing MANET Security Through Federated Learning and Multiobjective Optimization: A Trust-Aware Routing Framework",
       "venue": "IEEE Access",
       "type": "Article",
-      "citations": 39,
+      "citations": 46,
       "url": "https://doi.org/10.1109/ACCESS.2024.3505236"
     },
     {
@@ -160,7 +160,7 @@
       "title": "SSDWSN: A Scalable Software-Defined Wireless Sensor Networks",
       "venue": "IEEE Access",
       "type": "Article",
-      "citations": 13,
+      "citations": 18,
       "url": "https://doi.org/10.1109/ACCESS.2024.3362353"
     },
     {
@@ -176,7 +176,7 @@
       "title": "An Overview of Machine Learning Techniques in Local Path Planning for Autonomous Underwater Vehicles",
       "venue": "IEEE Access",
       "type": "Review",
-      "citations": 54,
+      "citations": 59,
       "url": "https://doi.org/10.1109/ACCESS.2023.3249966"
     },
     {
@@ -200,7 +200,7 @@
       "title": "Machine Learning Techniques for Intrusion Detection in Smart Healthcare Systems: A Comparative Analysis",
       "venue": "Proc. 4th ICSSA 2022",
       "type": "Conference Paper",
-      "citations": 15,
+      "citations": 17,
       "url": "https://doi.org/10.1109/ICSSA54161.2022.9870973"
     },
     {
@@ -224,7 +224,7 @@
       "title": "Sign language detection using convolutional neural network for teaching and learning application",
       "venue": "Indonesian J. of Electrical Engineering and Computer Science",
       "type": "Article",
-      "citations": 4,
+      "citations": 5,
       "url": "https://doi.org/10.11591/ijeecs.v28.i1.pp358-364"
     },
     {
@@ -240,7 +240,7 @@
       "title": "Optimization of Random Forest with Genetic Algorithm for Determination of Assessment",
       "venue": "Proc. ICEECIT 2022",
       "type": "Conference Paper",
-      "citations": 3,
+      "citations": 2,
       "url": "https://doi.org/10.1109/ICEECIT55908.2022.10030278"
     },
     {
@@ -280,7 +280,7 @@
       "title": "Matching User in Online Learning using Artificial Intelligence for Recommendation of Competition",
       "venue": "Proc. 4th ICVEE 2021",
       "type": "Conference Paper",
-      "citations": 1,
+      "citations": 0,
       "url": "https://doi.org/10.1109/ICVEE54186.2021.9648844"
     },
     {
@@ -288,7 +288,7 @@
       "title": "Weight Term Document in Clustering Algorithm for Classification a Final Project in Online Learning",
       "venue": "Proc. IRSAEVE 2021",
       "type": "Conference Paper",
-      "citations": 0,
+      "citations": 1,
       "url": "https://doi.org/10.1109/IRSAEVE52613.2021.9604020"
     },
     {
@@ -312,7 +312,7 @@
       "title": "The New Intelligent Wireless Sensor Network using Artificial Intelligence for Building Fire Disasters",
       "venue": "Proc. 2020 3rd ICVEE",
       "type": "Conference Paper",
-      "citations": 8,
+      "citations": 9,
       "url": "https://doi.org/10.1109/ICVEE50212.2020.9243210"
     },
     {
@@ -376,7 +376,7 @@
       "title": "Toward Adaptive and Scalable OpenFlow-SDN Flow Control: A Survey",
       "venue": "IEEE Access",
       "type": "Article",
-      "citations": 165,
+      "citations": 168,
       "url": "https://doi.org/10.1109/ACCESS.2019.2932422"
     },
     {
@@ -392,7 +392,7 @@
       "title": "Mobility-aware IMU-based energy efficient routing protocol for UWSN",
       "venue": "Universal J. of Electrical and Electronic Engineering",
       "type": "Article",
-      "citations": 3,
+      "citations": 4,
       "url": "https://doi.org/10.13189/ujeee.2019.060411"
     },
     {
@@ -416,7 +416,7 @@
       "title": "Review on energy efficient opportunistic routing protocol for underwater wireless sensor networks",
       "venue": "KSII Transactions on Internet and Information Systems",
       "type": "Review",
-      "citations": 13,
+      "citations": 14,
       "url": "https://doi.org/10.3837/tiis.2018.07.006"
     },
     {
@@ -520,7 +520,7 @@
       "title": "A survey of security and privacy in connected vehicles",
       "venue": "Wireless Sensor and Mobile Ad Hoc Networks",
       "type": "Book Chapter",
-      "citations": 69,
+      "citations": 73,
       "url": "https://doi.org/10.1007/978-1-4939-2468-4_10"
     },
     {
@@ -528,7 +528,7 @@
       "title": "Emergency rescue localization (ERL) using GPS, wireless LAN and camera",
       "venue": "Int. J. of Software Engineering and Its Applications",
       "type": "Article",
-      "citations": 14,
+      "citations": 15,
       "url": "https://doi.org/10.14257/ijseia.2015.9.9.19"
     },
     {
@@ -600,7 +600,7 @@
       "title": "Greedy routing in underwater acoustic sensor networks: A survey",
       "venue": "Int. J. of Distributed Sensor Networks",
       "type": "Review",
-      "citations": 78,
+      "citations": 79,
       "url": "https://doi.org/10.1155/2013/701834"
     },
     {
@@ -664,7 +664,7 @@
       "title": "Ant colony robot motion planning",
       "venue": "Eurocon 2005",
       "type": "Conference Paper",
-      "citations": 28,
+      "citations": 29,
       "url": "https://doi.org/10.1109/eurcon.2005.1629898"
     }
   ]
